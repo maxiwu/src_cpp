@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build and Run C++ Hello World",
+			"type": "shell",
+			"command": "clang++",
+			"args": [
+				"main.cpp",
+				"-o",
+				"hello",
+				"&&",
+				"./hello"
+			],
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		}
+	]
+}
