@@ -1,0 +1,24 @@
+# CMake build and generated files
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cbp
+*.user
+*.workspace
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.dir/
+# MacOS
+.DS_Store
+# VSCode
+.vscode/
+# Executables
+hello
+*.exe
+*.out
+*.app

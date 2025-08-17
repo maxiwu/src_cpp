@@ -1,3 +1,0 @@
-/Users/maxiwu/Documents/src_cpp/build/CMakeFiles/hello.dir
-/Users/maxiwu/Documents/src_cpp/build/CMakeFiles/edit_cache.dir
-/Users/maxiwu/Documents/src_cpp/build/CMakeFiles/rebuild_cache.dir
