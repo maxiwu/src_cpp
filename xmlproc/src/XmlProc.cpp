@@ -1,4 +1,4 @@
-#include "XmlProc.h"
+#include "../include/XmlProc.h"
 #include <iostream>
 
 XmlProc::XmlProc() : doc(nullptr) {}

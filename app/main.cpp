@@ -1,5 +1,5 @@
+#include "../xmlproc/include/XmlProc.h"
 #include <iostream>
-#include "XmlProc.h"
 #include <string>
 
 int main() {
